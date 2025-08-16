@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Política de Privacidade – SPortplace</title>
+
+  <style>
+    /* ====== topo fixo ====== */
+    header {
+      position: fixed; top: 0; left: 0; width: 100%;
+      height: 70px; background: #000; color: #fff;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 20px; box-sizing: border-box; z-index: 1000;
+    }
+    header a { color: #fff; text-decoration: none; margin-left: 16px; }
+    body { margin: 0; padding-top: 70px; font-family: Arial, Helvetica, sans-serif; }
+
+    /* ====== conteúdo ====== */
+    .container { max-width: 1100px; margin: 32px auto; padding: 0 16px; }
+    h1 { margin-bottom: 8px; }
+    .muted { color: #666; font-size: 14px; margin-bottom: 24px; }
+    h2 { margin-top: 28px; }
+    ul { padding-left: 18px; }
+
+    /* ====== rodapé ====== */
+    footer { background:#111; color:#aaa; text-align:center; padding:24px 16px; margin-top: 48px; }
+    footer a { color:#fff; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <div><strong>SPORTPLACE</strong></div>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="login.html">Login</a>
+      <a href="cadastro.html">Cadastro</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Política de Privacidade</h1>
+    <p class="muted">Última atualização: <span id="ultima-atualizacao"></span></p>
+
+    <p>A sua privacidade é importante para nós. Esta política explica como coletamos, usamos e protegemos seus dados no site <strong>SPortplace</strong>.</p>
+
+    <h2>1. Informações que coletamos</h2>
+    <ul>
+      <li>Dados de cadastro e compra (nome, e-mail, endereço, pagamento).</li>
+      <li>Dados de navegação (IP, dispositivo, páginas acessadas, cookies).</li>
+    </ul>
+
+    <h2>2. Como usamos os dados</h2>
+    <ul>
+      <li>Processar pedidos e pagamentos;</li>
+      <li>Enviar confirmações, atualizações e ofertas (com seu consentimento);</li>
+      <li>Melhorar a experiência no site e cumprir obrigações legais.</li>
+    </ul>
+
+    <h2>3. Compartilhamento</h2>
+    <p>Não vendemos seus dados. Podemos compartilhar com processadores de pagamento, logística e autoridades quando exigido por lei.</p>
+
+    <h2>4. Cookies</h2>
+    <p>Usamos cookies para lembrar suas preferências e melhorar a navegação. Você pode desativá-los no navegador, porém algumas funções podem não operar corretamente.</p>
+
+    <h2>5. Segurança</h2>
+    <p>Adotamos medidas técnicas e administrativas para proteger os dados contra acesso, alteração ou destruição não autorizados.</p>
+
+    <h2>6. Direitos do titular (LGPD)</h2>
+    <p>Você pode solicitar acesso, correção, portabilidade ou exclusão dos seus dados, além de revogar consentimentos.</p>
+
+    <h2>7. Retenção</h2>
+    <p>Guardamos os dados apenas pelo tempo necessário para cumprir finalidades legais, contábeis e de negócio.</p>
+
+    <h2>8. Alterações</h2>
+    <p>Podemos atualizar esta política. Publicaremos a versão vigente nesta página.</p>
+
+    <h2>9. Contato</h2>
+    <p>E-mail para privacidade: <a href="mailto:contato@Sportplace.com">contato@Sportplace.com</a></p>
+  </main>
+
+  <footer>
+    <p>© 2025 Sportplace • <a href="politica-privacidade.html">Política de Privacidade</a></p>
+  </footer>
+
+  <script>
+    // coloca a data atual automaticamente
+    document.getElementById('ultima-atualizacao').textContent =
+      new Date().toLocaleDateString('pt-BR');
+  </script>
+</body>
+</html>
